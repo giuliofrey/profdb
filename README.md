@@ -80,7 +80,7 @@ Entries are stored as JSON files in your OS data directory:
 
 The `examples/` directory contains sample data (Nobel laureates in mechanism design) and an exported HTML table.
 
-[View the example HTML table](https://htmlpreview.github.io/?https://github.com/giuliofrey/profdb/blob/main/examples/professors.html)
+[View the example HTML table](https://raw.githack.com/giuliofrey/profdb/main/examples/professors.html)
 
 ## Development
 
