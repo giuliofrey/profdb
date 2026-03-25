@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Professor Database</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+            max-width: 1200px;
+            margin: 40px auto;
+            padding: 0 20px;
+            background-color: #f5f5f5;
+        }
+        h1 {
+            color: #333;
+            border-bottom: 3px solid #007bff;
+            padding-bottom: 10px;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            background-color: white;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+            margin-top: 20px;
+        }
+        th {
+            background-color: #007bff;
+            color: white;
+            padding: 12px;
+            text-align: left;
+            font-weight: 600;
+        }
+        td {
+            padding: 12px;
+            border-bottom: 1px solid #e0e0e0;
+        }
+        tr:hover {
+            background-color: #f8f9fa;
+        }
+        .tags {
+            display: flex;
+            gap: 6px;
+            flex-wrap: wrap;
+        }
+        .tag {
+            background-color: #e9ecef;
+            color: #495057;
+            padding: 4px 8px;
+            border-radius: 4px;
+            font-size: 0.85em;
+        }
+        a {
+            color: #007bff;
+            text-decoration: none;
+        }
+        a:hover {
+            text-decoration: underline;
+        }
+        .no-link {
+            color: #6c757d;
+            font-style: italic;
+        }
+    </style>
+</head>
+<body>
+    <h1>Professor Database</h1>
+    <table>
+        <thead>
+            <tr>
+                <th>Name</th>
+                <th>Institution</th>
+                <th>Tags</th>
+                <th>Homepage</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td><strong>Al Roth</strong></td>
+                <td>Stanford University</td>
+                <td><div class="tags"><span class="tag">Game Theory</span><span class="tag">Experimental Economics</span><span class="tag">Market Design</span></div></td>
+                <td><a href="https://web.stanford.edu/~alroth/" target="_blank">Visit</a></td>
+            </tr>
+            <tr>
+                <td><strong>Eric Maskin</strong></td>
+                <td>Harvard University</td>
+                <td><div class="tags"><span class="tag">game theory</span><span class="tag">mechanism design</span><span class="tag">social choice theory</span></div></td>
+                <td><a href="https://scholar.harvard.edu/maskin/home" target="_blank">Visit</a></td>
+            </tr>
+            <tr>
+                <td><strong>Paul Milgrom</strong></td>
+                <td>Stanford University</td>
+                <td><div class="tags"><span class="tag">auctions</span><span class="tag">incentive theory</span><span class="tag">game theory</span></div></td>
+                <td><a href="https://www.gsb.stanford.edu/faculty-research/faculty/paul-r-milgrom" target="_blank">Visit</a></td>
+            </tr>
+            <tr>
+                <td><strong>Robert Wilson</strong></td>
+                <td>Stanford University</td>
+                <td><div class="tags"><span class="tag">energy markets</span><span class="tag">market design</span><span class="tag">electricity pricing</span></div></td>
+                <td><a href="https://web.stanford.edu/~rwilson/" target="_blank">Visit</a></td>
+            </tr>
+            <tr>
+                <td><strong>Roger Myerson</strong></td>
+                <td>University of Chicago</td>
+                <td><div class="tags"><span class="tag">game theory</span><span class="tag">mechanism design</span><span class="tag">auction theory</span></div></td>
+                <td><a href="https://home.uchicago.edu/rmyerson/" target="_blank">Visit</a></td>
+            </tr>
+        </tbody>
+    </table>
+</body>
+</html>

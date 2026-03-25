@@ -18,4 +18,4 @@ Thumbs.db
 .pytest_cache/
 
 # Old artifacts
-professors.html
+/professors.html
