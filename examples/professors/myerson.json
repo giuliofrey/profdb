@@ -1,0 +1,16 @@
+{
+  "id": "roger-myerson",
+  "name": "Roger Myerson",
+  "institution": "University of Chicago",
+  "research_summary": "Roger Myerson is renowned for his foundational work in game theory, particularly refinements to Nash equilibrium and analysis of economic communication with asymmetric information. His research includes the revelation principle, revenue-equivalence theorem, and mechanism design theory, which address how to coordinate economic agents with conflicting interests. He has applied game-theoretic frameworks to political science, examining electoral systems and constitutional structures. Myerson's work has profoundly influenced economics and political science, earning him the 2007 Nobel Memorial Prize in Economic Sciences.",
+  "tags": [
+    "game theory",
+    "mechanism design",
+    "auction theory",
+    "political economy",
+    "incentive constraints",
+    "economic communication"
+  ],
+  "homepage": "https://home.uchicago.edu/rmyerson/",
+  "email": "rmyerson@uchicago.edu"
+}

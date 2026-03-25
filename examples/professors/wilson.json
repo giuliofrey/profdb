@@ -1,0 +1,16 @@
+{
+  "id": "robert-wilson",
+  "name": "Robert Wilson",
+  "institution": "Stanford University",
+  "research_summary": "Robert Wilson's research focuses on market design for energy systems, particularly in electricity pricing mechanisms and regulatory frameworks for power exchanges. His work addresses issues such as activity rules, ancillary services, and efficient market operations in the California Power Exchange.",
+  "tags": [
+    "energy markets",
+    "market design",
+    "electricity pricing",
+    "power exchanges",
+    "ancillary services",
+    "regulatory frameworks"
+  ],
+  "homepage": "https://web.stanford.edu/~rwilson/",
+  "email": "RWilson@stanford.edu"
+}

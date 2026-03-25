@@ -1,0 +1,17 @@
+{
+  "id": "paul-r-milgrom",
+  "name": "Paul Milgrom",
+  "institution": "Stanford University",
+  "research_summary": "Paul Milgrom is renowned for his work on auction theory and design, particularly in creating mechanisms for allocating resources efficiently. His research spans industrial economics, incentive theory, game theory, and market design, with notable contributions to auction formats like the simultaneous ascending auction used in FCC spectrum auctions. He has applied theoretical insights to real-world problems, advising on auction designs for internet advertising, spectrum sales, and complex service procurement.",
+  "tags": [
+    "auctions",
+    "incentive theory",
+    "game theory",
+    "market design",
+    "industrial economics",
+    "mechanism design",
+    "resource allocation"
+  ],
+  "homepage": "https://www.gsb.stanford.edu/faculty-research/faculty/paul-r-milgrom",
+  "email": ""
+}
